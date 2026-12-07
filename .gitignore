@@ -1,0 +1,19 @@
+/target
+**/*.rs.bk
+
+# Compiled binaries & debug symbols (publish via GitHub Releases)
+*.exe
+*.dll
+*.pdb
+*.lib
+
+# Runtime user data, credentials, tokens, audio cache & logs
+data/
+*.log
+
+# Local editor / assistant configs
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
